@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d/linjiangyu52-coder/makefun-guilty-dog-p912/rank.svg)](https://make.fun/bounty/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d)
 [![reward](https://make.fun/badge/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d/linjiangyu52-coder/makefun-guilty-dog-p912/reward.svg)](https://make.fun/bounty/u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d)
 
-**Dinner Was Lovely, Thank You** — a golden retriever sits at the head of the Christmas table with his napkin already tucked in, an empty platter in front of him, gravy paw prints leading straight to his chair, and one last drumstick hidden under his Santa hat. He has no idea what happened to dinner.
+**Exhibit A Is Sitting in the Pan** — a corgi sits inside the empty turkey roasting pan in the middle of the ruined Christmas table, gold paper crown tilted, gravy on its chest, one clean-picked drumstick bone between its paws, pleading innocence at the camera while the cat points at it like a witness identifying the culprit.
 
 ## Run it
 
